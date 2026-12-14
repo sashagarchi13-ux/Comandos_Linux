@@ -1,2 +1,2 @@
 # Comandos_Linux
-comandos
+[Consultar los comandos](comando_linux)
