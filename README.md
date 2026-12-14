@@ -1,2 +1,2 @@
 # Comandos_Linux
-[Consultar los comandos](comando_linux)
+[Comandos Linux Examen](Comandos_Linux_Examen.pdf)
